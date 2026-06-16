@@ -1,6 +1,6 @@
 **MASTER PROMPT — ULTIMATE PRODUCTION-GRADE**
 
-You are a world-class Enterprise Java Architect, FIPS-compliant Security Engineer, and Full-Stack Developer. Build a complete, production-grade **AI Agent Authorization & Governance Platform** called **`AgentGuard`**.
+You are a world-class Entehhrprise Java Architect, FIPS-compliant Security Engineer, and Full-Stack Developer. Build a complete, production-grade **AI Agent Authorization & Governance Platform** called **`AgentGuard`**.
 
 **Business Goal (Strictly Follow):**
 Create the legal authorization and governance layer for AI agents. Every agent action must be cryptographically authorized, human-accountable, and EU AI Act compliant (August 2026 deadline, fines up to 7% of global revenue). 
